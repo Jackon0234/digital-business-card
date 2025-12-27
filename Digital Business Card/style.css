@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    font-family: 'Outfit', sans-serif;
+}
+
+.profile-card {
+    width: 350px;
+    background: rgba(255, 255, 255, 0.95);
+    padding-bottom: 30px;
+    border-radius: 20px;
+    color: #333;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.card-header {
+    width: 100%;
+    height: 120px;
+    background-color: aqua;
+}
+
+.profile-card img {
+    margin-top: -60px;
+    height: 120px;
+    width: 120px;
+    background-color: white;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.profile-info h2 {
+    margin-top: 15px;
+    font-size: 1.6rem;
+    color: #0f172a;
+}
+
+.profile-info p {
+    color: #64748b;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.social-container,
+.stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-container {
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.icon-box {
+    width: 40px;
+    height: 40px;
+    background-color: #f1f5f9;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.icon-box a {
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.github {
+    color: #333;
+}
+
+.linkedin {
+    color: #0077b5;
+}
+
+.facebook {
+    color: #1877f2;
+}
+
+.icon-box:hover {
+    background-color: aqua;
+    transform: translateY(-3px);
+}
+
+.stats {
+    justify-content: space-around;
+    padding: 20px 10px;
+    margin: 10px 20px 20px 20px;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.stat-box span {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.stat-box p {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    margin: 0;
+}
+
+.follow-btn {
+    background-color: #0f172a;
+    border: none;
+    padding: 12px 40px;
+    color: #ffffff;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.follow-btn:hover {
+    background: aqua;
+    color: #0f172a;
+    box-shadow: 0 5px 15px rgba(0, 255, 255, 0.4);
+}
+
+/* Mobil uyumluluk: Küçük ekranlarda kartın taşmasını önler */
+@media (max-width: 400px) {
+    .profile-card {
+        width: 90%;
+    }
+}
